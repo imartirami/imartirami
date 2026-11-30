@@ -28,7 +28,7 @@ More projects coming soon.
 
 ## Currently
 
-Improving my C and C++ programming skills.
+Improving my C and python programming skills.
 
 Learning about algorithms and data structures.
 
