@@ -12,7 +12,7 @@ I'm interested in understanding how software works under the hood, solving probl
 
 ![Python](https://img.shields.io/badge/Language-Python-black)
 
-![Git](https://img.shields.io/badge/Language-Git-black)
+![Git](https://img.shields.io/badge/Tool-Git-black)
 
 ![Github](https://img.shields.io/badge/Tool-Github-black)
 
