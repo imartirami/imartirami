@@ -1,36 +1,32 @@
-Hi, I'm Nacho
+# Hello, I'm Nacho
 
-Software Development Student | 42
+Software Development Student at ![42](https://img.shields.io/badge/42-School-black)
 
-I'm a software development student at 42, currently building my skills in C and C++ through hands-on projects.
+I'm a software development student at 42, currently building my skills in C and Python through hands-on projects.
 
 I'm interested in understanding how software works under the hood, solving problems, and continuously improving my programming skills.
 
-Technologies & Tools
+## Technologies & Tools
 
-Languages
+![C](https://img.shields.io/badge/Language-C-black)
 
-C
+![Python](https://img.shields.io/badge/Language-Python-black)
 
-C++
+![Git](https://img.shields.io/badge/Language-Git-black)
 
-Tools
+![Github](https://img.shields.io/badge/Tool-Github-black)
 
-Git
-
-GitHub
-
-Projects
+## Projects
 
 A selection of my programming projects:
 
-push_swap — Sorting algorithms and stack manipulation (C).
+**push_swap** — Sorting algorithms and stack manipulation (C).
 
-Piscine Reloaded — Programming fundamentals and exercises (C).
+**a_maze_ing** — Pathfinding algorithms (Python).
 
 More projects coming soon.
 
-Currently
+## Currently
 
 Improving my C and C++ programming skills.
 
@@ -40,7 +36,7 @@ Working on practical software development projects.
 
 Exploring different areas of software engineering.
 
-Contact
+## Contact
 
 GitHub: @imartirami
 
